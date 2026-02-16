@@ -1,0 +1,11 @@
+## To Do!
+
+
+Load assets into scene + give box colliders 
+Create script for helicopter (player) movement
+Create GameManager script for helicopter statistics (how many soldiers are in helicopter no more than 3)
+In script dd text updates oncollision
+In script create a cap for no more than 3 soldiers in at a time
+In script create reset on 'R' function
+When no soldiers left -> Load you win scene
+When heli collides with tree -> Load you lose scene
